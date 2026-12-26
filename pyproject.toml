@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hhttoolbox"
+version = "1.0.0"
+description = "Hilbert spectrum and Holo-Hilbert spectrum of nonlinear, non-stationary time series"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Albert C. Yang" },
+]
+keywords = ["Hilbert-Huang transform", "Holo-Hilbert spectral analysis", "HHSA", "empirical mode decomposition", "amplitude modulation", "cross-frequency coupling", "time series"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = ["numpy>=1.21", "scipy>=1.7"]
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+
+[project.urls]
+Homepage = "https://precisionpsychiatry.org/tools/"
+Repository = "https://github.com/accyang/hht-toolbox"
+
+[tool.setuptools.packages.find]
+where = ["python/src"]
