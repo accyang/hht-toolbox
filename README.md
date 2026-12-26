@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Version | 1.0.0 |
+| Version | 1.0.1 |
 | Released | 26 December 2026 |
 | From | Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung University and Taipei Veterans General Hospital — <https://precisionpsychiatry.org/> |
 | Source | <https://github.com/accyang/hht-toolbox> |
@@ -57,9 +57,8 @@ toolbox; it is written for R2017b or later and was tested on R2026a.
 addpath('path/to/hht-toolbox/matlab');
 ```
 
-For the decomposition, put `eemd.m` of Y.-H. Wang (the fast EMD/EEMD code of the
-Research Center for Adaptive Data Analysis, National Central University) on the
-path too. A copy, with its compiled files for Windows and Linux, is in the
+For the decomposition, put `eemd.m` of Y.-H. Wang (the fast EMD/EEMD code) on
+the path too. A copy, with its compiled files for Windows and Linux, is in the
 folder `matlab/eemd` of
 <https://github.com/accyang/causal-decomposition-analysis>. That code is
 distributed for educational and academic purposes only.
@@ -199,7 +198,7 @@ The decomposition, if you use the one named under Install:
 And the toolbox, with its version, so that others can reproduce your analysis:
 
 > Yang AC. HHT toolbox: Hilbert and Holo-Hilbert spectral analysis for MATLAB
-> and Python, version 1.0.0. Laboratory of Precision Psychiatry, National Yang
+> and Python, version 1.0.1. Laboratory of Precision Psychiatry, National Yang
 > Ming Chiao Tung University and Taipei Veterans General Hospital; 2026.
 > https://precisionpsychiatry.org/tools/
 

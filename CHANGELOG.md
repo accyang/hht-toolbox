@@ -1,5 +1,11 @@
 # Changes
 
+## 1.0.1 — 26 December 2026
+
+Only the text of the README changed (the installation section). The code and its
+results are those of version 1.0.0, so docs/VALIDATION.md holds for this version
+as well.
+
 ## 1.0.0 — 26 December 2026
 
 First public release. The MATLAB functions are a revision of the laboratory's

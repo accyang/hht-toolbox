@@ -9,7 +9,7 @@ abstract: >-
   series, with MATLAB and Python implementations. The empirical mode
   decomposition is supplied by a separate package.
 type: software
-version: 1.0.0
+version: 1.0.1
 date-released: "2026-12-26"
 license: BSD-3-Clause
 url: "https://precisionpsychiatry.org/tools/"
